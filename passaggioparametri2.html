@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Passaggio Parametri</title>
+</head>
+<body>
+    <h3>Dati Spedizione</h3>
+    Indirizzo: <input type="text" id="indirizzo"><br>
+    Città: <input type="text" id="citta"><br>
+    Nazione: <input type="text" id="nazione"><br><br>
+    <button onclick="salva()">Avanti</button>
+
+    <script>
+        function salva() {
+            let dati = [
+                document.getElementById("indirizzo").value,
+                document.getElementById("citta").value,
+                document.getElementById("nazione").value
+            ];
+            localStorage.setItem("p2", dati.join(";"));
+            window.location.href = "https://alexmihalache-school.github.io/mio-progetto/passaggioparametri3.html";
+        }
+    </script>
+</body>
+</html>
