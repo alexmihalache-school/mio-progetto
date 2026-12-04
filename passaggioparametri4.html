@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina 4</title>
+</head>
+<body>
+    <h3>Riepilogo</h3>
+    <div id="risultato"></div>
+
+    <script>
+        let p1 = localStorage.getItem("p1").split(";");
+        let p2 = localStorage.getItem("p2").split(";");
+        let p3 = localStorage.getItem("p3").split(";");
+
+        document.getElementById("risultato").innerHTML = 
+            "<b>Personali:</b> " + p1[0] + " " + p1[1] + ", " + p1[2] + " anni, " + p1[3] + "<br>" +
+            "<b>Spedizione:</b> " + p2[0] + ", " + p2[1] + " (" + p2[2] + ")<br>" +
+            "<b>Fatturazione:</b> " + p3[0] + ", " + p3[1] + " (" + p3[2] + ") - CF: " + p3[3];
+    </script>
+</body>
+</html>
