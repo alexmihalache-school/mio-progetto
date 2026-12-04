@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina 1</title>
+</head>
+<body>
+    <h3>Dati Personali</h3>
+    Nome: <input type="text" id="nome"><br>
+    Cognome: <input type="text" id="cognome"><br>
+    Età: <input type="number" id="eta"><br>
+    Sesso: <input type="text" id="sesso"><br><br>
+    <button onclick="salva()">Avanti</button>
+
+    <script>
+        function salva() {
+            let dati = [
+                document.getElementById("nome").value,
+                document.getElementById("cognome").value,
+                document.getElementById("eta").value,
+                document.getElementById("sesso").value
+            ];
+            localStorage.setItem("p1", dati.join(";"));
+            window.location.href = "https://alexmihalache-school.github.io/mio-progetto/passaggioparametri2.html";
+        }
+    </script>
+</body>
+</html>
