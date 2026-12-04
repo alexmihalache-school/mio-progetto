@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Passaggio Parametri</title>
+</head>
+<body>
+    <h3>Dati Fatturazione</h3>
+    Indirizzo: <input type="text" id="indirizzo"><br>
+    Città: <input type="text" id="citta"><br>
+    Nazione: <input type="text" id="nazione"><br>
+    Codice Fiscale: <input type="text" id="cf"><br><br>
+    <button onclick="salva()">Avanti</button>
+
+    <script>
+        function salva() {
+            let dati = [
+                document.getElementById("indirizzo").value,
+                document.getElementById("citta").value,
+                document.getElementById("nazione").value,
+                document.getElementById("cf").value
+            ];
+            localStorage.setItem("p3", dati.join(";"));
+            window.location.href = "https://alexmihalache-school.github.io/mio-progetto/passaggioparametri4.html";
+        }
+    </script>
+</body>
+</html>
